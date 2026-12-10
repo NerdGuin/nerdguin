@@ -3,7 +3,7 @@ import Developer from 'nerdguin';
 
 class AboutMe extends Developer {
   name       = 'Victor';
-  age        = 21;
+  age        = 22;
   work       = false;
   locality   = 'Brazil';
   english    = 'Basic';
